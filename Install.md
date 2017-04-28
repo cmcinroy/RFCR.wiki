@@ -1,6 +1,9 @@
 # Prerequisites
 - Python 3 (and pip)
 - pip3 install gTTS --user
+- pip3 install bokeh --user
+# downgrade default tornado install to be compatible with boken 0.12.5
+- pip3 install tornado==4.4.2 --user
 - Ensure audio is directed to HDMI output:
 ```
   sudo nano /boot/config.txt
