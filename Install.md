@@ -1,6 +1,7 @@
 # Prerequisites
 - Python3 (and python3-pip)
 - pip3 install gTTS --user
+- pip3 install pandas --user
 - pip3 install bokeh --user
 # downgrade default tornado install to be compatible with boken 0.12.5
 - pip3 install tornado==4.4.2 --user
