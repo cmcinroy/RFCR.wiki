@@ -4,4 +4,4 @@ Startup shell script opens:
 * on-screen keyboard
 * the audit log (tail -f temp/rfcr.log)
 * the bokeh sever process (bokeh serve plot.py)
-* a browser window displaying the live bokeh graph (http://localhost:5006/plot)
+* a browser window displaying the live bokeh graph (`http://localhost:5006/plot`)
